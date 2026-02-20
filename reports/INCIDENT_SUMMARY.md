@@ -9,9 +9,6 @@
 
 ## Affected System
 - **Agent Name**: Motive (Agent 001)
-- **Operating System**: Windows 11 Home 10.0.26100.78401
-- **System Resources**: 12 cores, 7.7GB RAM, Intel Core i5-1235U
-- **IP Address**: 10.0.1.165
 - **Agent Version**: Wazuh v4.14.3
 - **Agent Status**: Connected
 
@@ -24,7 +21,6 @@
 | High | 12 | Requires patching within 7 days |
 | Medium | 9 | Requires patching within 30 days |
 | Low | 1 | Standard patch schedule |
-| Pending | 2 | Awaiting analysis |
 | **TOTAL** | **25** | |
 
 ### Risk Rating: CRITICAL ⚠️
